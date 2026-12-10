@@ -1,5 +1,4 @@
-## Hi there 👋
-
+[![Boot.dev Learn HTTP Clients in Go certificate](https://api.boot.dev/v1/static/certificate/265ac05a-5e21-4fac-bcfb-1b194c1b12b0)](https://www.boot.dev/certificates/265ac05a-5e21-4fac-bcfb-1b194c1b12b0)
 <!--
 **aarathyr-itteloc/aarathyr-itteloc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
